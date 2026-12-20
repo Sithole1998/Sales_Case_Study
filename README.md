@@ -56,6 +56,5 @@ The analysis addresses the following questions:
 - Introduce minimum promotional prices: Establish a minimum price threshold to prevent promotions from generating losses.
 - Monitor daily performance: Develop a dashboard to track sales revenue, quantity sold, selling price, cost of sales and gross profit.
 
- of demand, the analysis evaluates customer responsiveness to promotional pricing.
-
-The findings can help retailers understand purchasing behaviour, assess promotional effectiveness, and make informed decisions regarding pricing strategies and profitability.
+## Conclusion
+The analysis reveals an interesting contrast between sales performance and profitability. The product generated approximately R186.91 million in revenue and sold more than 5.27 million units. However, it recorded an overall gross loss of R7.12 million. Promotional pricing was effective in increasing customer demand and generating additional revenue. Nevertheless, all three promotional periods resulted in negative gross profit. The most important business insight is that increasing sales volume does not necessarily translate into increased profitability. The retailer should therefore focus on balancing competitive pricing, customer demand and cost management to achieve sustainable financial performance.
